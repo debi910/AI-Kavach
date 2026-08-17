@@ -1,0 +1,9 @@
+*.o
+*.out
+fuzz_target
+fuzz_target_patched
+target_regress
+findings/
+fuzz_log.txt
+*.pptx
+*.pdf
